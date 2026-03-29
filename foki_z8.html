@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Fokin Z10_html</title>
+</head>
+<body style="font-family: Arial;">
+
+    <h1>Budowa selektora</h1>
+
+    <h1>1. Wymienić oraz opisz dwie części selektora.</h1>
+    <ul>
+        <li><b>Selektor</b> określa do jakich elementów ma zostać przypisane formatowanie. np. p h1
+        <li><p><b>Deklaracja</b> jest umieszczona w nawiasie klamrowym {...} i podaje to formatowanie.<br>
+Każda deklaracja składa się z:
+ przynajmniej z jednego zespołu cecha lub inaczej własność albo właściwość (ang.
+property)<br>
+ wartość (ang. value), przy czym można podać dowolną liczbę, rozdzielając kolejne
+znakiem średnika (;).</p>
+        </li>
+
+   <h1>2. Znaczenie nawiasów klamrowym {...}</h1>
+   <p><b>Nawiasy klamrowe</b>
+{...} służą do definiowania bloków deklaracji.<br> Otaczają one zbiór właściwości i wartości, które mają zostać zastosowane do określonego selektora (np. znacznika html, klasy lub id).</p>
+
+   <h1>3. Opisz cechy.</h1>
+   <p>Każda grupa elementów (znaczników np. &lt;body&gt;&lt;p&gt;&lt;b&gt;) ma określony zespół cech CSS,
+które można jej przypisać.<br>
+Każda cecha ma ściśle wyszczególnioną listę wartości, które może przyjąć.<br>
+Na przykład: cecha text-align (wyrównanie tekstu) może być przypisana tylko i wyłącznie do
+elementów blokowych, ponieważ podanie jej dla elementów wyświetlanych w linii nie
+miałoby sensu.<br> Z drugiej strony cecha ta może przyjmować tylko wartości takie jak: left,
+right, center, justify.<br> Przypisanie do niej np. wartości koloru nie miałoby sensu.
+
+   <h1>4. Opisz wartości</h1>
+   <p><b>Wartość</b> określa konkretne ustawienie dla danej cechy. Znajduje się ona po dwukropku, a przed średnikiem. Przykładowo, dla cechy color wartością może być red.</p>
+
+   <h1>5. Kiedy stosujemy znak średnika (;), kiedy nie jest konieczny</h1>
+   <p><b>Średnik</b> stosujemy na końcu każdej deklaracji, aby oddzielić ją od kolejnej.<br><b><u>Średnik jest konieczny</b></u>, gdy w jednym bloku klamrowym występuje więcej niż jedna cecha.<br> A przy ostatniej deklaracji w bloku, aby uniknąć błędów przy dopisywaniu kolejnych linii <b><u>średnik na końcu deklaracji nie jest konieczny</b></u>.
+
+<h1>Przykład 1:</h1>
+<table border="1">
+    <tr>
+        <td>
+          p &lbrace; color: red; &rbrace;
+        </td>
+    </tr>
+</table>
+<p>Selektorem jest znacznik <b>p</b><br>
+      Deklaracja ma postać <b>&lbrace; color: red &rbrace;</b><br>
+      Cechą jest <b>color</b><br>
+      Wartością <b>red</b><br>
+
+<h1>Przykład 2:</h1>
+<table border="1">
+    <tr>
+        <td>
+          p b &lbrace; color: red; background-color: yellow &rbrace;
+        </td>
+    </tr>
+</table>
+<p><u><b>Selektorem</u></b> jest zestawienie znaczników p b.<br>
+   <u><b>Deklaracja</u></b> zawiera dwa zespoły cecha-wartość.
+</body>
+</html>
+
+<!-- Fokin Z10_html -->
